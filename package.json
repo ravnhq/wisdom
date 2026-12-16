@@ -50,7 +50,7 @@
     "playwright": "^1.59.1",
     "tailwindcss": "^4.3.0",
     "typescript": "^6.0.3",
-    "vite": "8.0.11",
+    "vite": "8.3.7",
     "vitest": "^4.1.12",
     "wxt": "^0.20.27"
   },
